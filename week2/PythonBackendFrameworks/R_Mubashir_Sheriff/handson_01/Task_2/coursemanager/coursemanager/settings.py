@@ -29,6 +29,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'rest_framework', #Added the rest framework to the installed apps
+    'courses.apps.CoursesConfig', #Added the course app to the installed apps
 ]
 
 MIDDLEWARE = [
